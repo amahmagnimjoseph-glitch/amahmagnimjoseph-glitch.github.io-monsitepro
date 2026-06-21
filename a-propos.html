@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>À propos - Mon site</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            color: #333;
+            text-align: center;
+            background-color: #f5f5f5;
+            animation: fadeIn 0.8s ease-out;
+            transition: background-color 0.3s, color 0.3s;
+        }
+        body.dark-mode {
+            background-color: #1a1a1a;
+            color: #f5f5f5;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        nav {
+            background: #0066cc;
+            padding: 15px;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 5px 10px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+        nav a:hover {
+            color: #ffdd00;
+        }
+        .contenu {
+            padding: 40px 20px;
+        }
+        h1 {
+            color: #0066cc;
+            margin-top: 30px;
+            font-size: 36px;
+        }
+        .carte {
+            background: white;
+            padding: 30px;
+            margin: 30px auto;
+            max-width: 500px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        .carte p {
+            font-size: 18px;
+            line-height: 1.6;
+            margin: 15px 0;
+        }
+        .nom {
+            color: #0066cc;
+            font-weight: bold;
+            font-size: 22px;
+        }
+        .cv-btn {
+            display: inline-block;
+            padding: 12px 25px;
+            background: #0066cc;
+            color: white;
+            text-decoration: none;
+            border-radius: 25px;
+            margin-top: 20px;
+            transition: 0.3s;
+        }
+        .cv-btn:hover {
+            background: #ff6600;
+            transform: translateY(-2px);
+        }
+        footer {
+            background: #333;
+            color: white;
+            padding: 30px 20px;
+            margin-top: 50px;
+        }
+        footer a {
+            color: #ccc;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+        .social {
+            font-size: 28px;
+            margin: 15px 0;
+        }
+        .back-to-top {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: #0066cc;
+            color: white;
+            padding: 12px 16px;
+            border-radius: 50%;
+            text-decoration: none;
+            font-size: 20px;
+            opacity: 0.8;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="index.html">Accueil</a>
+        <a href="a-propos.html">À propos</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+    
+    <div class="contenu">
+        <h1>À propos de moi</h1>
+        <div class="carte">
+            <p class="nom">👋 Je m'appelle Magnim Joseph</p>
+            <p>Je suis passionné par la création de sites web et j'apprends le code HTML et CSS.</p>
+            <p>Je vis à <strong>Kara, Togo</strong> et je rêve de devenir développeur web professionnel.</p>
+            <p style="margin-top: 20px; color: #666; font-style: italic;">"Ce site est mon premier projet réalisé entièrement à la main !"</p>
+            <a href="#" class="cv-btn">📄 Télécharger mon CV</a>
+        </div>
+    </div>
+    
+    <footer>
+        <p>© 2026 Magnim Joseph - Tous droits réservés</p>
+        <p class="social">
+            <a href="#">📘</a>
+            <a href="#">🐦</a>
+            <a href="#">📸</a>
+            <a href="#">💼</a>
+        </p>
+        <p>
+            <a href="https://github.com/amahmagnimjoseph-glitch">GitHub</a> | 
+            <a href="#">Twitter</a>
+        </p>
+    </footer>
+    
+    <a href="#" class="back-to-top">↑</a>
+</body>
+</html>

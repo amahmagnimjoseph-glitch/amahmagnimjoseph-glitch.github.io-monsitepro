@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Mon premier site</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            color: #333;
+            text-align: center;
+            background-color: #f5f5f5;
+            animation: fadeIn 0.8s ease-out;
+            transition: background-color 0.3s, color 0.3s;
+        }
+        body.dark-mode {
+            background-color: #1a1a1a;
+            color: #f5f5f5;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        nav {
+            background: #0066cc;
+            padding: 15px;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 5px 10px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+        nav a:hover {
+            color: #ffdd00;
+        }
+        .banniere {
+            background: linear-gradient(135deg, #0066cc, #00ccff);
+            color: white;
+            padding: 80px 20px;
+            margin-bottom: 30px;
+            position: relative;
+        }
+        .banniere h1 {
+            color: white;
+            margin: 0;
+            font-size: 42px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        .banniere p {
+            margin: 15px 0 0;
+            font-size: 20px;
+        }
+        .dark-toggle {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: rgba(255,255,255,0.2);
+            border: 2px solid white;
+            color: white;
+            padding: 8px 15px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-size: 14px;
+        }
+        .contenu {
+            padding: 20px;
+        }
+        .rectangle {
+            width: 300px;
+            height: 200px;
+            background: linear-gradient(45deg, #0066cc, #00ccff);
+            margin: 20px auto;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+        .lien-cours {
+            color: #0066cc;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+        .lien-cours:hover {
+            color: #ff6600;
+        }
+        .stats {
+            background: white;
+            padding: 20px;
+            margin: 20px auto;
+            max-width: 300px;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .stats p {
+            font-size: 18px;
+            color: #666;
+        }
+        .stats span {
+            color: #0066cc;
+            font-weight: bold;
+            font-size: 24px;
+        }
+        footer {
+            background: #333;
+            color: white;
+            padding: 30px 20px;
+            margin-top: 50px;
+        }
+        footer a {
+            color: #ccc;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+        footer a:hover {
+            color: #ffdd00;
+        }
+        .social {
+            font-size: 28px;
+            margin: 15px 0;
+        }
+        .back-to-top {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: #0066cc;
+            color: white;
+            padding: 12px 16px;
+            border-radius: 50%;
+            text-decoration: none;
+            font-size: 20px;
+            opacity: 0.8;
+            transition: 0.3s;
+        }
+        .back-to-top:hover {
+            opacity: 1;
+            transform: translateY(-3px);
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="index.html">Accueil</a>
+        <a href="a-propos.html">À propos</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+    
+    <div class="banniere">
+        <button class="dark-toggle" onclick="toggleDarkMode()">🌙 Mode sombre</button>
+        <h1>Bienvenue sur mon site !</h1>
+        <p>Je suis en train d'apprendre le code.</p>
+    </div>
+    
+    <div class="contenu">
+        <div class="rectangle"></div>
+        <p><a href="https://openclassrooms.com" class="lien-cours">Cours gratuits ici</a></p>
+        
+        <div class="stats">
+            <p>👀 Visites : <span id="visites">0</span></p>
+        </div>
+    </div>
+    
+    <footer>
+        <p>© 2026 Magnim Joseph - Tous droits réservés</p>
+        <p class="social">
+            <a href="#">📘</a>
+            <a href="#">🐦</a>
+            <a href="#">📸</a>
+            <a href="#">💼</a>
+        </p>
+        <p>
+            <a href="https://github.com/amahmagnimjoseph-glitch">GitHub</a> | 
+            <a href="#">Twitter</a> | 
+            <a href="#">LinkedIn</a>
+        </p>
+    </footer>
+    
+    <a href="#" class="back-to-top">↑</a>
+    
+    <script>
+        // Compteur de visites
+        let visites = localStorage.getItem('visites') || 0;
+        visites++;
+        localStorage.setItem('visites', visites);
+        document.getElementById('visites').textContent = visites;
+        
+        // Mode sombre
+        function toggleDarkMode() {
+            document.body.classList.toggle('dark-mode');
+            const btn = document.querySelector('.dark-toggle');
+            btn.textContent = document.body.classList.contains('dark-mode') ? '☀️ Mode clair' : '🌙 Mode sombre';
+        }
+    </script>
+</body>
+</html>

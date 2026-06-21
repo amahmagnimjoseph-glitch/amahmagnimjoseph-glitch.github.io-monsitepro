@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Portfolio - Mon site</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            color: #333;
+            text-align: center;
+            background-color: #f5f5f5;
+            animation: fadeIn 0.8s ease-out;
+            transition: background-color 0.3s, color 0.3s;
+        }
+        body.dark-mode {
+            background-color: #1a1a1a;
+            color: #f5f5f5;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        nav {
+            background: #0066cc;
+            padding: 15px;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 5px 10px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+        nav a:hover {
+            color: #ffdd00;
+        }
+        h1 {
+            color: #0066cc;
+            margin-top: 30px;
+            font-size: 36px;
+        }
+        .contenu {
+            padding: 20px;
+        }
+        .projet {
+            background: white;
+            padding: 25px;
+            margin: 20px auto;
+            max-width: 400px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+        .projet:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+        .projet h3 {
+            color: #0066cc;
+            margin-top: 0;
+            font-size: 22px;
+        }
+        .projet p {
+            color: #666;
+            margin-top: 10px;
+        }
+        .galerie {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 15px;
+            max-width: 500px;
+            margin: 30px auto;
+        }
+        .galerie-item {
+            background: linear-gradient(135deg, #0066cc, #00ccff);
+            height: 150px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 40px;
+        }
+        footer {
+            background: #333;
+            color: white;
+            padding: 30px 20px;
+            margin-top: 50px;
+        }
+        footer a {
+            color: #ccc;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+        .social {
+            font-size: 28px;
+            margin: 15px 0;
+        }
+        .back-to-top {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: #0066cc;
+            color: white;
+            padding: 12px 16px;
+            border-radius: 50%;
+            text-decoration: none;
+            font-size: 20px;
+            opacity: 0.8;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="index.html">Accueil</a>
+        <a href="a-propos.html">À propos</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+    
+    <h1>Mes Projets</h1>
+    
+    <div class="contenu">
+        <div class="projet">
+            <h3>🌐 Mon premier site web</h3>
+            <p>Site vitrine avec HTML et CSS. Mon tout premier projet !</p>
+        </div>
+        
+        <div class="projet">
+            <h3>📱 Application mobile</h3>
+            <p>Projet en cours...</p>
+        </div>
+        
+        <div class="projet">
+            <h3>🎨 Design graphique</h3>
+            <p>Créations visuelles et logos.</p>
+        </div>
+        
+        <h2 style="color: #0066cc; margin-top: 40px;">Galerie</h2>
+        <div class="galerie">
+            <div class="galerie-item">🖼️</div>
+            <div class="galerie-item">🎨</div>
+            <div class="galerie-item">💻</div>
+            <div class="galerie-item">📱</div>
+        </div>
+    </div>
+    
+    <footer>
+        <p>© 2026 Magnim Joseph - Tous droits réservés</p>
+        <p class="social">
+            <a href="#">📘</a>
+            <a href="#">🐦</a>
+            <a href="#">📸</a>
+            <a href="#">💼</a>
+        </p>
+        <p>
+            <a href="https://github.com/amahmagnimjoseph-glitch">GitHub</a> | 
+            <a href="#">Twitter</a>
+        </p>
+    </footer>
+    
+    <a href="#" class="back-to-top">↑</a>
+</body>
+</html>
